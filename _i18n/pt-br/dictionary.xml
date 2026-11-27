@@ -259,7 +259,6 @@
   <block id="c7f5c1a75acc58c6f004efc0ce1eba09" category="list-text">*Anexo (Opcional)*: Carregue até cinco anexos, um de cada vez.</block>
   <block id="bfa80e7aaad6da353b431bff3a0e12d6" category="paragraph">Os anexos são limitados a 25 MB por arquivo. As seguintes extensões de arquivo são suportadas: txt, log, pdf, jpg/jpeg, rtf, doc/docx, xls/xlsx e csv.</block>
   <block id="baaf0e61add7d12cf8d12e023d5aef18" category="inline-image-macro">Uma captura de tela do formulário Criar um caso que permite criar um caso com o Suporte da NetApp .</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="bd965e38a0c9cf27aa1bde099308e23f" category="paragraph-title">Depois que você terminar</block>
   <block id="18f487556417bb6d9721a7005ae097c9" category="paragraph">Um pop-up aparecerá com o número do seu caso de suporte. Um especialista em suporte da NetApp analisará seu caso e entrará em contato com você em breve.</block>
   <block id="0ff9b4b8684b9e03c9c1e1320935eae3" category="paragraph">Para obter um histórico dos seus casos de suporte, você pode selecionar *Configurações &gt; Linha do tempo* e procurar por ações chamadas "criar caso de suporte". Um botão na extrema direita permite expandir a ação para ver detalhes.</block>
@@ -285,9 +284,7 @@
   <block id="059e856250b59be3069246887b74a23c" category="list-text">Modifique o intervalo de datas escolhendo um intervalo de datas exato ou escolhendo um período de tempo diferente.</block>
   <block id="a1bb576be9e5a356290f231efb51b3f5" category="list-text">Filtrar o conteúdo das colunas.</block>
   <block id="1c6ea5ef583389e18e7d7bda70beaa71" category="inline-image-macro">O ícone de mais que aparece na tabela</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">Altere as colunas que aparecem na tabela selecionando<block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block> e então escolher as colunas que você gostaria de exibir.</block>
   <block id="ad0ae9ea1f2e8d973a9a0f6bb169f494" category="inline-image-macro">Um ícone com três pontos que aparece na última coluna da tabela</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">Gerencie um caso existente selecionando<block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> e selecionando uma das opções disponíveis:</block>
   <block id="6d9dd74e7709ef802d299966f7898f6b" category="list-text">*Ver caso*: Veja detalhes completos sobre um caso específico.</block>
   <block id="8e6b52a532a4fbbfc98dca3ebfa5f1e6" category="list-text">*Atualizar notas do caso*: Forneça detalhes adicionais sobre seu problema ou selecione *Carregar arquivos* para anexar até no máximo cinco arquivos.</block>
   <block id="bb6d5d351525342dd6b3cf4d15b6f298" category="list-text">*Fechar caso*: Forneça detalhes sobre o motivo pelo qual você está fechando o caso e selecione *Fechar caso*.</block>
@@ -383,7 +380,6 @@
   <block id="7c6859274ee77ca082be3dcb424a440e" category="list-text">Em Configuração geral do sistema de arquivos, forneça o seguinte:</block>
   <block id="73834661f85b42765d73b7cd61d1475c" category="list-text">*Nome do sistema de arquivos*: Digite um nome para o sistema de arquivos.</block>
   <block id="f22c148b111a19f2c93bf5b1c1cbb2a6" category="list-text">*Tipo de implantação*: Selecione um tipo de implantação.</block>
-  <block id="a578dfdba57cca5b9cde80a5e42544c6" category="list-text">*Tags*: Opcionalmente, você pode adicionar até 50 tags.</block>
   <block id="fced9e440363d93f4173eeec105848ba" category="list-text">Em *Detalhes do sistema de arquivos*, forneça o seguinte:</block>
   <block id="6157c9c13988e3cea6397632d4ceff7e" category="list-text">*Capacidade de armazenamento SSD*: Insira a capacidade de armazenamento e selecione a unidade de capacidade de armazenamento.</block>
   <block id="7966c6503cb79e36fabb3ff4e34bd3b0" category="list-text">*Configuração SMB/CIFS*: Opcional.  Se você planeja usar o protocolo SMB/CIFS para acessar volumes, deverá configurar o Active Directory para a VM de armazenamento durante a criação do sistema de arquivos.  Forneça os seguintes detalhes para a VM de armazenamento criada para este sistema de arquivos.</block>
@@ -391,7 +387,6 @@
   <block id="40d5b51d14509b2edd0b3f2e2f7b4d16" category="list-text">*Endereços IP de DNS*: insira até três endereços IP de DNS separados por vírgulas.</block>
   <block id="bd6be1639018b8c5d6e8890abfeb9a86" category="list-text">*Nome NetBIOS do servidor SMB*: insira o nome NetBIOS do servidor SMB do objeto de computador do Active Directory a ser criado para sua VM de armazenamento.  Este é o nome desta VM de armazenamento no Active Directory.</block>
   <block id="9cde0d4f721e9dd46ee08cd7269ed334" category="list-text">*Nome de usuário*: insira o nome de usuário da conta de serviço no seu Active Directory existente.</block>
-  <block id="e24761c7bad25686cb666d806d41f118" category="paragraph">Não inclua um prefixo ou sufixo de domínio.  Para<block ref="12b7d14652df10aa9f451c7fe6099813" prefix=" " category="inline-code"></block> , usar<block ref="73acd9a5972130b75066c82595a1fae3" prefix=" " category="inline-code"></block> .</block>
   <block id="607150b328611d3e8448d9a5d4d7dcdc" category="list-text">*Senha*: Digite a senha para a conta de serviço.</block>
   <block id="d77a3c4ae070a0bcef9218f6fc17aa27" category="list-text">*Unidade organizacional*: Opcionalmente, insira o nome da Unidade Organizacional onde você pretende criar a conta de computador para o FSx for ONTAP.  A UO é o nome do caminho distinto da unidade organizacional à qual você deseja unir o sistema de arquivos.</block>
   <block id="fea14911b4f38c15e2a4cd16496b6997" category="list-text">*Grupo de administradores delegados*: Opcionalmente, insira o nome do grupo no seu Active Directory que pode administrar seu sistema de arquivos.</block>
@@ -463,7 +458,6 @@
   <block id="257ce4bae137964f3625a1e1d6f1369b" category="list-text">Migração: transfere seus dados para o sistema de arquivos FSx for ONTAP de destino</block>
   <block id="30940cba2bad8606f971a78b21b2ec59" category="list-text">Recuperação de desastres a quente: garante alta disponibilidade e recuperação rápida de desastres para cargas de trabalho críticas</block>
   <block id="4479dbc11cc7245a39dd940a6a86b3a5" category="list-text">Recuperação de desastres a frio ou arquivados:</block>
-  <block id="a7683152ac8a3322afd2ab0f568eb7ab" category="list-text">Recuperação de desastres a frio: usa objetivos de tempo de recuperação (RTO) e objetos de ponto de recuperação (RPO) mais longos para reduzir custos</block>
   <block id="24249670ae7cb490931a0cfb669e35fb" category="list-text">Arquivo: replica dados para armazenamento de longo prazo e conformidade</block>
   <block id="6311ae17c1ee52b36e68aaf4ad066387" category="list-text">Outro</block>
   <block id="c09b5be4c2da04f4040eef1878f258aa" category="inline-link-macro">Documentação do ONTAP 9</block>
@@ -473,9 +467,7 @@
   <block id="a1eefe5e0a806535abe58cb68a54c9d1" category="paragraph">Para todos os casos de uso, se você habilitar snapshots para retenção de longo prazo, a política de replicação padrão será _MirrorAndVault_.</block>
   <block id="181b737a36ca59661f38fe5373437f6a" category="list-text">*Política de níveis*: Selecione a política de níveis para os dados armazenados no volume de destino.  A política de camadas assume como padrão a política de camadas recomendada para o caso de uso selecionado.</block>
   <block id="b3e9c4cd60af78168e1dfa0923b34db0" category="inline-link-macro">Capacidade de armazenamento de volume</block>
-  <block id="538da000f69d1359c086e0483675390f" category="paragraph">Se você selecionou o caso de uso de migração, o Workload Factory seleciona automaticamente copiar a política de camadas do volume de origem para o volume de destino.  Você pode desmarcar a opção de copiar a política de camadas e selecionar uma política de camadas que se aplique ao volume selecionado para replicação.</block>
   <block id="c0fb38c08c1fe26c6d51d93cc15693b0" category="list-text">*Taxa máxima de transferência*: Selecione *Limitado* e insira o limite máximo de transferência em MB/s.  Como alternativa, selecione *Ilimitado*.</block>
-  <block id="c498491de58eb1c7c7b811d5555b1afc" category="paragraph">Sem um limite, o desempenho da rede e dos aplicativos pode diminuir.  Como alternativa, recomendamos uma taxa de transferência ilimitada para sistemas de arquivos FSx for ONTAP para cargas de trabalho críticas, por exemplo, aquelas usadas principalmente para recuperação de desastres.</block>
   <block id="7edcd879f968b4375bcba0ad4e18005d" category="list-text">Em Configurações de replicação, forneça o seguinte:</block>
   <block id="def706abaa127d74aee20fd4789add37" category="list-text">*Intervalo de replicação*: selecione a frequência com que os instantâneos são transferidos do volume de origem para o volume de destino.</block>
   <block id="3fa74f1d72fd1aab6c47bb2b48e47218" category="list-text">*Retenção de longo prazo*: Opcionalmente, habilite snapshots para retenção de longo prazo.  A retenção de longo prazo permite que os serviços empresariais continuem operando mesmo em caso de falha completa do site, permitindo que os aplicativos passem por failover de forma transparente usando uma cópia secundária.</block>
@@ -675,8 +667,6 @@
   <block id="7ef603b4e7f8efb6252e42ef0745f9cc" category="list-text">Para implantações de segunda geração, você pode ajustar a capacidade.</block>
   <block id="6eb76be6a5409fb6f547e3cf3944cfe6" category="list-text">*Capacidade de throughput por par HA*: Selecione a capacidade de throughput por número de pares HA. Os sistemas de arquivos de primeira geração suportam apenas um par HA (alta disponibilidade).</block>
   <block id="ee6e43b0904c4672da5651009001b259" category="list-text">*IOPS provisionadas*: Selecione uma das seguintes opções:</block>
-  <block id="2c8c409e84df8a5368e9fc203dacd0e0" category="list-text">*Automático*: No modo automático, para cada GiB criado, são adicionados 3 IOPS.</block>
-  <block id="080138c9fde9abc63b7003839106198b" category="list-text">*Provisionado pelo usuário*: Para provisionado pelo usuário, insira o valor de IOPS.</block>
   <block id="dd34b811cd079417f985f8f56a4f1dca" category="list-text">*Credenciais da VM de armazenamento*: Opcional. Digite seu nome de usuário. A senha pode ser específica para este sistema de arquivos ou você pode usar a mesma senha inserida para as credenciais do ONTAP . A senha pode ser definida agora ou mais tarde.</block>
   <block id="4f1bd0ace83aba374b7ff69066a53c58" category="inline-xref">detalhes do grupo de segurança</block>
   <block id="e41bac724f43b475f854e3aa1664b8de" category="paragraph">Para um novo grupo de segurança, consulte <block ref="592b894db662c6a6a8229aea3f9a37fa" category="inline-xref-macro-rx"></block> Para obter uma descrição dos protocolos, portas e funções do grupo de segurança.</block>
@@ -684,17 +674,12 @@
   <block id="e050f36de18bf9eec79dfa74451d3df0" category="doc">Suporte para replicação de dados entre Cloud Volumes ONTAP e FSx for ONTAP</block>
   <block id="7736ebd5eab336ae9e7647e31955b0cc" category="paragraph">A replicação de dados agora está disponível entre um sistema Cloud Volumes ONTAP e um sistema de arquivos FSx for ONTAP a partir do NetApp Console.</block>
   <block id="f319ee95d93a22851e4a5522d2273836" category="paragraph"><block ref="f319ee95d93a22851e4a5522d2273836" category="inline-link-macro-rx"></block></block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">Este é um ID gerado pelo sistema que corresponde ao seu e-mail. Na página *Gerenciamento de NSS*, você pode visualizar seu e-mail no <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> menu.</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">Se você precisar atualizar seus tokens de credencial de login, também há a opção *Atualizar Credenciais* no <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> menu.</block>
   <block id="a374db47ec4f6c8b0b47234eb4f19712" category="paragraph">Replique os dados para se proteger contra perda de dados caso a região onde seus dados residem sofra um desastre. A replicação de dados é compatível entre sistemas de arquivos FSx for ONTAP e sistemas ONTAP locais ou Cloud Volumes ONTAP.</block>
   <block id="99f375ee1d56d1983309c071fe9cb69a" category="paragraph">Os volumes replicados no sistema de arquivos de destino são volumes de proteção de dados (DP) e seguem o formato de nomenclatura:<block ref="4b5beb37da0fa6444b7f9f92238aadb1" prefix=" " category="inline-code"></block>.</block>
   <block id="66de39f46af06b661b7bce68c01c8e61" category="list-text">A replicação não é suportada para volumes em um estado diferente de disponível, criado ou com configuração incorreta, e quando a versão do ONTAP não é compatível.</block>
   <block id="96ba6e4ef9df4a236ca029bbe4504ef8" category="list-text">Na página Systems do NetApp Console, arraste o sistema de arquivos FSx for ONTAP de origem, o sistema ONTAP local ou o sistema Cloud Volumes ONTAP sobre o sistema de arquivos FSx for ONTAP de destino e selecione *Replicação*.</block>
   <block id="af523b162a02562eeefa105871379e55" category="list-text">*Nome do destino*: você aplicou o nome do destino ao arrastar e soltar o sistema de storage de origem no sistema de destino na página Sistemas do Console.</block>
   <block id="837278414ab16e2a74dfc1b2102bcd54" category="list-text">*FSx for ONTAP file system*: Selecione as credenciais, a região e o nome do FSx for ONTAP file system de destino.</block>
-  <block id="33d481ba528452e02faf75a2f7350ee4" category="list-text">*Ponto de acesso S3*: Opcionalmente, anexe um ponto de acesso S3 para acessar os dados do sistema de arquivos FSx for ONTAP residentes em volumes NFS ou SMB/CIFS por meio das APIs do AWS S3. Somente o tipo de acesso a arquivos é compatível. Forneça os seguintes detalhes:</block>
   <block id="41706ab07c21315a8c38172f78132df3" category="list-text">*Nome do ponto de acesso S3*: insira o nome do ponto de acesso S3.</block>
   <block id="49abb21c910ce41b88d46bbe2dbec336" category="list-text">*User*: Selecione um usuário existente com acesso ao volume ou crie um novo usuário.</block>
   <block id="ce5abe58cc3ff0993fa9e0b2c6ad1340" category="list-text">*Tipo de usuário*: selecione *UNIX* ou *Windows* como o tipo de usuário.</block>
@@ -736,7 +721,6 @@
   <block id="292198e01fad7795066f40b6fec350fd" category="list-text">Em *FSx for ONTAP*, selecione o sistema de arquivos que contém o(s) volume(s) a serem replicados.</block>
   <block id="bc9c958c3279391522e702151359608b" category="list-text">Selecione a guia *Replication relationships*.</block>
   <block id="23c1b911bea8dc9e9cdd65d07a7745ca" category="list-text">Na tabela de relações de replicação, selecione a relação de replicação para migrar e, em seguida, selecione *Migrar replicação*.</block>
-  <block id="e4d846e7cde6ab6686b9817d81bc55f6" category="list-text">Analise as informações na caixa de diálogo Cut over replication e digite _cut over_ para confirmar.</block>
   <block id="882f34227a47a95827c88036c610642f" category="list-text">Selecione *Cut over*.</block>
   <block id="fb042b7b99959e391eeb7c417511098a" category="section-title">16 de fevereiro de 2026</block>
   <block id="498aaff0cc400a96455ebb5b21ae7ffa" category="paragraph">Para usar este recurso, <block ref="a00423c4266b8832da7ddbc75235d0cb" category="inline-link-macro-rx"></block> e selecione *Migração* como caso de uso. Para concluir o processo de migração, você deve <block ref="26b59663dcf673cfcdf7f1e6b23597f9" category="inline-link-macro-rx"></block> imediatamente para migrar permanentemente os dados e as configurações da VM de storage para o sistema de arquivos FSx for ONTAP de destino.</block>
@@ -840,4 +824,22 @@
   <block id="edd9b651163313031882b1c38ec03792" category="doc">Replicar dados com Amazon FSx for NetApp ONTAP</block>
   <block id="4dd81c3ec298b3b3b12adbd43350c454" category="paragraph">_Balanced (Auto)_ é a política de tiering padrão ao criar um volume usando o console do Workload Factory. Para obter mais informações sobre políticas de tiering de volume, consulte <block ref="de51d392f5d252a956349995f441f55c" category="inline-link-macro-rx"></block> na documentação do AWS FSx for NetApp ONTAP. Observe que o Workload Factory usa nomes baseados em casos de uso no console do Workload Factory para políticas de tiering e inclui os nomes das políticas de tiering do FSx for ONTAP entre parênteses.</block>
   <block id="c09808c9c6aa7961a8051c74e6c9def1" category="paragraph"><block ref="e0c6b7f121093601ef05ca7413d94a77" category="inline-link-macro-rx"></block> para o(s) volume(s) alvo após a transição.</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">Altere as colunas que aparecem na tabela selecionando <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block> e escolhendo as colunas que deseja exibir.</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">Gerencie um caso existente selecionando <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> e selecionando uma das opções disponíveis:</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">Este é um ID gerado pelo sistema que corresponde ao seu e-mail. Na página *Gerenciamento de NSS*, você pode visualizar seu e-mail no <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> menu.</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">Se você precisar atualizar seus tokens de credencial de login, também há a opção *Atualizar Credenciais* no <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> menu.</block>
+  <block id="f1b07a92206c4c754a94e53f7689754c" category="list-text">*Etiquetas*: opcionalmente, adicione até 50 etiquetas.</block>
+  <block id="96670371cecb6a756df9b595b15158cd" category="paragraph">Não inclua prefixo ou sufixo de domínio. Para<block ref="12b7d14652df10aa9f451c7fe6099813" prefix=" " category="inline-code"></block>, use<block ref="73acd9a5972130b75066c82595a1fae3" prefix=" " category="inline-code"></block>.</block>
+  <block id="f60c32c8840b60336dc686a005a1f285" category="list-text">*Automático*: adiciona 3 IOPS para cada GiB criado.</block>
+  <block id="9189671719d6818c498409c1e5072e93" category="list-text">*Provisionado pelo usuário*: insira o valor de IOPS.</block>
+  <block id="52ececd26fdf3aeb609b43b1a2351dce" category="list-text">Recuperação de desastres a frio: utiliza objetivos de tempo de recuperação (RTO) e objetivos de ponto de recuperação (RPO) mais longos para reduzir custos</block>
+  <block id="9342c910715cbc240f2326ae4acf0b13" category="paragraph">Se você selecionou o caso de uso de migração, o Workload Factory seleciona automaticamente a opção de copiar a política de camadas do volume de origem para o volume de destino. Você pode desmarcar a opção de copiar a política de camadas e selecionar uma política de camadas que se aplique ao volume selecionado para replicação.</block>
+  <block id="11344bfee35372c82f1f9d0f2403bf89" category="paragraph">Sem um limite, o desempenho da rede e dos aplicativos pode ser prejudicado. No entanto, recomendamos uma taxa de transferência ilimitada para os sistemas de arquivos do FSx for ONTAP em cargas de trabalho críticas, como aquelas usadas principalmente para recuperação de desastres.</block>
+  <block id="df86c67dbb15747ae4f136d0920a1dce" category="list-text">*Ponto de acesso S3*: Opcionalmente, anexe um ponto de acesso S3 para acessar os dados do sistema de arquivos FSx for ONTAP residentes em volumes NFS ou SMB/CIFS por meio das APIs do AWS S3. Somente o tipo de acesso a arquivos é compatível. Forneça os seguintes detalhes:</block>
+  <block id="4db89734d848869d20c5c98a44e7de1b" category="list-text">Conclua as etapas para testar a transição e, em seguida, execute a transição propriamente dita.</block>
+  <block id="fa0ab2f86cd05046110c737fd5ce84b8" category="paragraph">Se você fechar a caixa de diálogo durante o processo, poderá verificar o *status da migração do SVM* na guia *Relações de replicação* e continuar a operação de cutover quando tudo estiver pronto.</block>
+  <block id="981cf06d12c9b4f422a2927885d64c6f" category="list-text">Analise as informações na caixa de diálogo Cut over replication e depois digite _cut over_ para concluir o processo.</block>
 </blocks>

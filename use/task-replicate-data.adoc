@@ -97,7 +97,7 @@ Durante a migração, os clientes acessam os dados do sistema de arquivos ONTAP.
 *** Recuperação de desastres a quente: garante alta disponibilidade e recuperação rápida de desastres para cargas de trabalho críticas
 *** Recuperação de desastres a frio ou arquivados:
 +
-**** Recuperação de desastres a frio: usa objetivos de tempo de recuperação (RTO) e objetos de ponto de recuperação (RPO) mais longos para reduzir custos
+**** Recuperação de desastres a frio: utiliza objetivos de tempo de recuperação (RTO) e objetivos de ponto de recuperação (RPO) mais longos para reduzir custos
 **** Arquivo: replica dados para armazenamento de longo prazo e conformidade
 
 
@@ -126,11 +126,11 @@ Quando os nomes das máquinas virtuais de armazenamento de origem e de destino s
 _Balanced (Auto)_ é a política de tiering padrão ao criar um volume usando o console do Workload Factory. Para obter mais informações sobre políticas de tiering de volume, consulte link:https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/volume-storage-capacity.html#data-tiering-policy["Capacidade de armazenamento de volume"^] na documentação do AWS FSx for NetApp ONTAP. Observe que o Workload Factory usa nomes baseados em casos de uso no console do Workload Factory para políticas de tiering e inclui os nomes das políticas de tiering do FSx for ONTAP entre parênteses.
 
 +
-Se você selecionou o caso de uso de migração, o Workload Factory seleciona automaticamente copiar a política de camadas do volume de origem para o volume de destino.  Você pode desmarcar a opção de copiar a política de camadas e selecionar uma política de camadas que se aplique ao volume selecionado para replicação.
+Se você selecionou o caso de uso de migração, o Workload Factory seleciona automaticamente a opção de copiar a política de camadas do volume de origem para o volume de destino. Você pode desmarcar a opção de copiar a política de camadas e selecionar uma política de camadas que se aplique ao volume selecionado para replicação.
 
 .. *Taxa máxima de transferência*: Selecione *Limitado* e insira o limite máximo de transferência em MB/s.  Como alternativa, selecione *Ilimitado*.
 +
-Sem um limite, o desempenho da rede e dos aplicativos pode diminuir.  Como alternativa, recomendamos uma taxa de transferência ilimitada para sistemas de arquivos FSx for ONTAP para cargas de trabalho críticas, por exemplo, aquelas usadas principalmente para recuperação de desastres.
+Sem um limite, o desempenho da rede e dos aplicativos pode ser prejudicado. No entanto, recomendamos uma taxa de transferência ilimitada para os sistemas de arquivos do FSx for ONTAP em cargas de trabalho críticas, como aquelas usadas principalmente para recuperação de desastres.
 
 
 
@@ -258,7 +258,11 @@ Revise estes requisitos antes de começar.
 . Em *FSx for ONTAP*, selecione o sistema de arquivos que contém o(s) volume(s) a serem replicados.
 . Selecione a guia *Replication relationships*.
 . Na tabela de relações de replicação, selecione a relação de replicação para migrar e, em seguida, selecione *Migrar replicação*.
-. Analise as informações na caixa de diálogo Cut over replication e digite _cut over_ para confirmar.
+. Conclua as etapas para testar a transição e, em seguida, execute a transição propriamente dita.
++
+Se você fechar a caixa de diálogo durante o processo, poderá verificar o *status da migração do SVM* na guia *Relações de replicação* e continuar a operação de cutover quando tudo estiver pronto.
+
+. Analise as informações na caixa de diálogo Cut over replication e depois digite _cut over_ para concluir o processo.
 
 
 . Selecione *Cut over*.

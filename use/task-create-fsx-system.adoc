@@ -74,7 +74,7 @@ Essa configuração de par HA único é recomendada para cargas de trabalho que 
 
 
 
-.. *Tags*: Opcionalmente, você pode adicionar até 50 tags.
+.. *Etiquetas*: opcionalmente, adicione até 50 etiquetas.
 
 
 . Em *Detalhes do sistema de arquivos*, forneça o seguinte:
@@ -96,7 +96,7 @@ Se o usuário fornecido não for o usuário fsxadmin e, posteriormente, você pr
 ... *Nome NetBIOS do servidor SMB*: insira o nome NetBIOS do servidor SMB do objeto de computador do Active Directory a ser criado para sua VM de armazenamento.  Este é o nome desta VM de armazenamento no Active Directory.
 ... *Nome de usuário*: insira o nome de usuário da conta de serviço no seu Active Directory existente.
 +
-Não inclua um prefixo ou sufixo de domínio.  Para `EXAMPLE\ADMIN` , usar `ADMIN` .
+Não inclua prefixo ou sufixo de domínio. Para `EXAMPLE\ADMIN`, use `ADMIN`.
 
 ... *Senha*: Digite a senha para a conta de serviço.
 ... *Unidade organizacional*: Opcionalmente, insira o nome da Unidade Organizacional onde você pretende criar a conta de computador para o FSx for ONTAP.  A UO é o nome do caminho distinto da unidade organizacional à qual você deseja unir o sistema de arquivos.
@@ -160,7 +160,7 @@ Você também pode carregar uma configuração salva.
 
 
 
-.. *Tags*: Opcionalmente, você pode adicionar até 50 tags.
+.. *Etiquetas*: opcionalmente, adicione até 50 etiquetas.
 
 
 . Em Detalhes do sistema de arquivos, forneça o seguinte:
@@ -174,8 +174,8 @@ Você também pode carregar uma configuração salva.
 .. *Capacidade de throughput por par HA*: Selecione a capacidade de throughput por número de pares HA. Os sistemas de arquivos de primeira geração suportam apenas um par HA (alta disponibilidade).
 .. *IOPS provisionadas*: Selecione uma das seguintes opções:
 +
-*** *Automático*: No modo automático, para cada GiB criado, são adicionados 3 IOPS.
-*** *Provisionado pelo usuário*: Para provisionado pelo usuário, insira o valor de IOPS.
+*** *Automático*: adiciona 3 IOPS para cada GiB criado.
+*** *Provisionado pelo usuário*: insira o valor de IOPS.
 
 
 .. *Credenciais ONTAP *: Opcional. Insira seu nome de usuário e senha do ONTAP . A senha pode ser definida agora ou mais tarde.
@@ -190,7 +190,7 @@ Se o usuário fornecido não for o usuário fsxadmin e, posteriormente, você pr
 ... *Nome NetBIOS do servidor SMB*: insira o nome NetBIOS do servidor SMB do objeto de computador do Active Directory a ser criado para sua VM de armazenamento.  Este é o nome desta VM de armazenamento no Active Directory.
 ... *Nome de usuário*: insira o nome de usuário da conta de serviço no seu Active Directory existente.
 +
-Não inclua um prefixo ou sufixo de domínio.  Para `EXAMPLE\ADMIN` , usar `ADMIN` .
+Não inclua prefixo ou sufixo de domínio. Para `EXAMPLE\ADMIN`, use `ADMIN`.
 
 ... *Senha*: Digite a senha para a conta de serviço.
 ... *Unidade organizacional*: Opcionalmente, insira o nome da Unidade Organizacional onde você pretende criar a conta de computador para o FSx for ONTAP.  A UO é o nome do caminho distinto da unidade organizacional à qual você deseja unir o sistema de arquivos.
